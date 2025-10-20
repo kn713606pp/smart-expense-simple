@@ -1,0 +1,147 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-header {
+  background: #1890ff;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+}
+
+.app-content {
+  padding: 24px;
+  background: #f5f5f5;
+  min-height: calc(100vh - 134px);
+}
+
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.input-section {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.input-section > * {
+  flex: 1;
+  min-width: 300px;
+}
+
+.app-footer {
+  text-align: center;
+  background: #f0f0f0;
+  color: #666;
+}
+
+.expense-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+}
+
+.expense-info {
+  flex: 1;
+}
+
+.expense-amount {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+.expense-category {
+  color: #666;
+  font-size: 14px;
+}
+
+.expense-description {
+  margin-top: 4px;
+  color: #333;
+}
+
+.expense-date {
+  color: #999;
+  font-size: 12px;
+}
+
+.voice-input-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.voice-button {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.voice-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+.voice-button.listening {
+  background: #ff4d4f;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.sync-status {
+  margin-bottom: 16px;
+  padding: 12px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.export-import {
+  margin-top: 24px;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .input-section {
+    flex-direction: column;
+  }
+  
+  .input-section > * {
+    min-width: 100%;
+  }
+  
+  .app-content {
+    padding: 16px;
+  }
+}
